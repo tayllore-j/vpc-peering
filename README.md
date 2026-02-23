@@ -1,19 +1,15 @@
 # AWS VPC Peering Project
 
-## Overview
-Built two AWS VPCs and connected them using a VPC peering connection. Configured routing and security controls, launched EC2 instances in each VPC, and validated cross-VPC connectivity.
+Designed and configured two VPCs with a VPC peering connection to enable private cross-VPC communication.
 
-## What I Configured
-- Two VPCs with non-overlapping CIDR blocks
-- Public and private subnets
-- VPC peering connection (created + accepted)
-- Route table updates in both VPCs to enable cross-VPC routing
-- Security group rules to allow required traffic between VPCs (SSH/ICMP as needed)
-- Elastic IP for the public instance to enable access using EC2 Instance Connect
+## Key Configurations
+- Created two VPCs with non-overlapping CIDR ranges
+- Configured public and private subnets
+- Established and accepted VPC peering connection
+- Updated route tables for cross-VPC routing
+- Configured security groups for controlled SSH/ICMP access
+- Associated Elastic IP for EC2 Instance Connect access
+- Validated connectivity between instances
 
-## Validation
-- Connected to the public instance using EC2 Instance Connect
-- Verified connectivity to the instance in the other VPC using private IP (ping / SSH depending on rules)
-
-## Skills Demonstrated
-AWS VPC, Subnets, Route Tables, Security Groups, Elastic IP, EC2, VPC Peering, Network Troubleshooting
+## Live Lab Link
+https://learn.nextwork.org/satisfied_vermilion_vibrant_porcupine/docs/aws-networks-peering
